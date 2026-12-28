@@ -1,6 +1,6 @@
 // 1. Asks GitHub for that repo's info
 // 2. Checks for a README, a license and old open issues
-// 3. According to step 2, prints a score out of 3.
+// 3. According to step 2, prints a score out of 4.
 
 const repoName = process.argv[2];
 
